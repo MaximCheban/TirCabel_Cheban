@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="16" fill="#141416"/>
+  <path d="M200 90 L170 140 H185 L175 190 L230 130 H210 Z" fill="#e8b923"/>
+  <text x="200" y="240" text-anchor="middle" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="13">Тиркабель</text>
+</svg>
